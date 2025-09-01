@@ -1,0 +1,53 @@
+{
+  "name": "neural-tts-reader",
+  "version": "1.0.0",
+  "description": "Enhanced TTS reader with neural voice detection and global shortcuts",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx electron main.js",
+    "dev": "npx electron main.js",
+    "pack": "electron-builder",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "electron",
+    "tts",
+    "text-to-speech",
+    "neural-voices",
+    "accessibility"
+  ],
+  "author": "Jp Cabral",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "tailwindcss": "^4.0.0",
+    "ts-node": "^10.9.0",
+    "zod": "^3.25.76"
+  },
+  "build": {
+    "appId": "com.yourcompany.neural-tts-reader",
+    "productName": "Neural TTS Reader",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "index.html",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  }
+}
